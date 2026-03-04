@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokemon Team Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <form id="searchForm" class="search" autocomplete="off">
+        <label for="pokeInput">Name or ID</label>
+        <div class="row">
+          <input id="pokeInput" type="text" placeholder="e.g., 25 or pikachu" />
+          <button id="findBtn" type="submit">Find</button>
+        </div>
+        <p id="status" class="status" aria-live="polite"></p>
+      </form>
+      <div class="preview">
+        <img id="pokeImg" alt="Pokemon sprite will appear here" />
+        <audio id="pokeAudio" controls></audio>
+        <div class="moves">
+          <div class="movesRow">
+            <select id="move1" disabled></select>
+            <select id="move2" disabled></select>
+          </div>
+          <div class="movesRow">
+            <select id="move3" disabled></select>
+            <select id="move4" disabled></select>
+          </div>
+        </div>
+        <button id="addBtn" type="button" disabled>Add to Team</button>
+      </div>
+    </section>
+    <section class="team">
+      <div id="teamList" class="teamList"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

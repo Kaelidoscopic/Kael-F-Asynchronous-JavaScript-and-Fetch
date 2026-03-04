@@ -1,0 +1,155 @@
+body 
+{
+  margin: 0;
+  background: #c8e6f5;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  color: #222;
+}
+
+.page 
+{
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card 
+{
+  background: #ffffff;
+  border: 6px solid #d6a21f;
+  border-radius: 40px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.search label 
+{
+  display: block;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.row 
+{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input 
+{
+  width: 220px;
+  padding: 8px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #777;
+  background: #f8f8f8;
+}
+
+#findBtn 
+{
+  padding: 8px 14px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #f1f1f1;
+  cursor: pointer;
+}
+
+#findBtn:hover 
+{
+  background: #e0e0e0;
+}
+
+#pokeImg 
+{
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin: 10px 0;
+  image-rendering: pixelated;
+}
+
+audio 
+{
+  width: 300px;
+  margin: 10px 0;
+}
+
+.moves 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.movesRow 
+{
+  display: flex;
+  gap: 10px;
+}
+
+select 
+{
+  width: 160px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #777;
+  background: #f8f8f8;
+}
+
+#addBtn 
+{
+  margin-top: 15px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #f1f1f1;
+  cursor: pointer;
+}
+
+#addBtn:hover 
+{
+  background: #e0e0e0;
+}
+
+.team 
+{
+  margin-top: 25px;
+  text-align: center;
+}
+
+.teamList 
+{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.teamItem 
+{
+  background: white;
+  border: 3px solid #d6a21f;
+  border-radius: 20px;
+  padding: 15px;
+  width: 400px;
+  margin: 0 auto;
+}
+
+.teamItem img 
+{
+  width: 100px;
+  height: 100px;
+  image-rendering: pixelated;
+}
+
+.teamItem h3 
+{
+  margin: 5px 0;
+  text-transform: capitalize;
+}
